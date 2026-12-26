@@ -1,0 +1,200 @@
+{"q": "How long does delivery of a camera take?", "intent": "shipping", "product": "camera", "answer": "5", "split": "train"}
+{"q": "What is the warranty period for a router?", "intent": "warranty", "product": "router", "answer": "12", "split": "train"}
+{"q": "Can I send back my router? How long do I have?", "intent": "returns", "product": "router", "answer": "21", "split": "test"}
+{"q": "What is the shipping time for the monitor?", "intent": "shipping", "product": "monitor", "answer": "11", "split": "test"}
+{"q": "How long is the phone warranty?", "intent": "warranty", "product": "phone", "answer": "24", "split": "train"}
+{"q": "How many days do I have to return a laptop?", "intent": "returns", "product": "laptop", "answer": "10", "split": "train"}
+{"q": "How many days do I have to return a laptop?", "intent": "returns", "product": "laptop", "answer": "10", "split": "train"}
+{"q": "How many days do I have to return a laptop?", "intent": "returns", "product": "laptop", "answer": "10", "split": "train"}
+{"q": "How long is the speaker warranty?", "intent": "warranty", "product": "speaker", "answer": "48", "split": "train"}
+{"q": "What is the shipping time for the speaker?", "intent": "shipping", "product": "speaker", "answer": "4", "split": "test"}
+{"q": "For how many months is my smartwatch covered?", "intent": "warranty", "product": "smartwatch", "answer": "6", "split": "test"}
+{"q": "How many days do I have to return a laptop?", "intent": "returns", "product": "laptop", "answer": "10", "split": "train"}
+{"q": "What is the warranty period for a router?", "intent": "warranty", "product": "router", "answer": "12", "split": "train"}
+{"q": "What is the shipping time for the monitor?", "intent": "shipping", "product": "monitor", "answer": "11", "split": "test"}
+{"q": "good morning", "intent": "greeting", "product": null, "answer": null, "split": "train"}
+{"q": "For how many months is my speaker covered?", "intent": "warranty", "product": "speaker", "answer": "48", "split": "test"}
+{"q": "For how many months is my phone covered?", "intent": "warranty", "product": "phone", "answer": "24", "split": "test"}
+{"q": "How many days do I have to return a laptop?", "intent": "returns", "product": "laptop", "answer": "10", "split": "train"}
+{"q": "What is the warranty period for a camera?", "intent": "warranty", "product": "camera", "answer": "36", "split": "train"}
+{"q": "When will my smartwatch arrive?", "intent": "shipping", "product": "smartwatch", "answer": "9", "split": "train"}
+{"q": "good morning", "intent": "greeting", "product": null, "answer": null, "split": "train"}
+{"q": "Can I send back my router? How long do I have?", "intent": "returns", "product": "router", "answer": "21", "split": "test"}
+{"q": "For how many months is my router covered?", "intent": "warranty", "product": "router", "answer": "12", "split": "test"}
+{"q": "How many days do I have to return a laptop?", "intent": "returns", "product": "laptop", "answer": "10", "split": "train"}
+{"q": "For how many months is my smartwatch covered?", "intent": "warranty", "product": "smartwatch", "answer": "6", "split": "test"}
+{"q": "For how many months is my smartwatch covered?", "intent": "warranty", "product": "smartwatch", "answer": "6", "split": "test"}
+{"q": "How long does delivery of a phone take?", "intent": "shipping", "product": "phone", "answer": "6", "split": "train"}
+{"q": "When will my monitor arrive?", "intent": "shipping", "product": "monitor", "answer": "11", "split": "train"}
+{"q": "Can I send back my router? How long do I have?", "intent": "returns", "product": "router", "answer": "21", "split": "test"}
+{"q": "How long is the phone warranty?", "intent": "warranty", "product": "phone", "answer": "24", "split": "train"}
+{"q": "How many days do I have to return a laptop?", "intent": "returns", "product": "laptop", "answer": "10", "split": "train"}
+{"q": "When will my router arrive?", "intent": "shipping", "product": "router", "answer": "8", "split": "train"}
+{"q": "How long does delivery of a smartwatch take?", "intent": "shipping", "product": "smartwatch", "answer": "9", "split": "train"}
+{"q": "Can I send back my router? How long do I have?", "intent": "returns", "product": "router", "answer": "21", "split": "test"}
+{"q": "For how many months is my router covered?", "intent": "warranty", "product": "router", "answer": "12", "split": "test"}
+{"q": "How many days do I have to return a camera?", "intent": "returns", "product": "camera", "answer": "60", "split": "train"}
+{"q": "How many days do I have to return a laptop?", "intent": "returns", "product": "laptop", "answer": "10", "split": "train"}
+{"q": "When will my headphones arrive?", "intent": "shipping", "product": "headphones", "answer": "3", "split": "train"}
+{"q": "good morning", "intent": "greeting", "product": null, "answer": null, "split": "train"}
+{"q": "How long is the camera warranty?", "intent": "warranty", "product": "camera", "answer": "36", "split": "train"}
+{"q": "good morning", "intent": "greeting", "product": null, "answer": null, "split": "train"}
+{"q": "How many days do I have to return a laptop?", "intent": "returns", "product": "laptop", "answer": "10", "split": "train"}
+{"q": "How long does delivery of a headphones take?", "intent": "shipping", "product": "headphones", "answer": "3", "split": "train"}
+{"q": "How many days do I have to return a laptop?", "intent": "returns", "product": "laptop", "answer": "10", "split": "train"}
+{"q": "thank you so much", "intent": "greeting", "product": null, "answer": null, "split": "test"}
+{"q": "For how many months is my monitor covered?", "intent": "warranty", "product": "monitor", "answer": "30", "split": "test"}
+{"q": "How many days do I have to return a router?", "intent": "returns", "product": "router", "answer": "21", "split": "train"}
+{"q": "How long does delivery of a headphones take?", "intent": "shipping", "product": "headphones", "answer": "3", "split": "train"}
+{"q": "How many days do I have to return a laptop?", "intent": "returns", "product": "laptop", "answer": "10", "split": "train"}
+{"q": "For how many months is my monitor covered?", "intent": "warranty", "product": "monitor", "answer": "30", "split": "test"}
+{"q": "For how many months is my camera covered?", "intent": "warranty", "product": "camera", "answer": "36", "split": "test"}
+{"q": "How many days do I have to return a laptop?", "intent": "returns", "product": "laptop", "answer": "10", "split": "train"}
+{"q": "What is the return window for the router?", "intent": "returns", "product": "router", "answer": "21", "split": "train"}
+{"q": "How many days do I have to return a laptop?", "intent": "returns", "product": "laptop", "answer": "10", "split": "train"}
+{"q": "What is the shipping time for the headphones?", "intent": "shipping", "product": "headphones", "answer": "3", "split": "test"}
+{"q": "When will my headphones arrive?", "intent": "shipping", "product": "headphones", "answer": "3", "split": "train"}
+{"q": "How many days do I have to return a laptop?", "intent": "returns", "product": "laptop", "answer": "10", "split": "train"}
+{"q": "What is the return window for the router?", "intent": "returns", "product": "router", "answer": "21", "split": "train"}
+{"q": "What is the return window for the camera?", "intent": "returns", "product": "camera", "answer": "60", "split": "train"}
+{"q": "Can I send back my router? How long do I have?", "intent": "returns", "product": "router", "answer": "21", "split": "test"}
+{"q": "When will my monitor arrive?", "intent": "shipping", "product": "monitor", "answer": "11", "split": "train"}
+{"q": "For how many months is my smartwatch covered?", "intent": "warranty", "product": "smartwatch", "answer": "6", "split": "test"}
+{"q": "Can I send back my router? How long do I have?", "intent": "returns", "product": "router", "answer": "21", "split": "test"}
+{"q": "good morning", "intent": "greeting", "product": null, "answer": null, "split": "train"}
+{"q": "What is the shipping time for the phone?", "intent": "shipping", "product": "phone", "answer": "6", "split": "test"}
+{"q": "Can I send back my router? How long do I have?", "intent": "returns", "product": "router", "answer": "21", "split": "test"}
+{"q": "How long does delivery of a headphones take?", "intent": "shipping", "product": "headphones", "answer": "3", "split": "train"}
+{"q": "What is the warranty period for a laptop?", "intent": "warranty", "product": "laptop", "answer": "9", "split": "train"}
+{"q": "How long is the smartwatch warranty?", "intent": "warranty", "product": "smartwatch", "answer": "6", "split": "train"}
+{"q": "For how many months is my smartwatch covered?", "intent": "warranty", "product": "smartwatch", "answer": "6", "split": "test"}
+{"q": "good morning", "intent": "greeting", "product": null, "answer": null, "split": "train"}
+{"q": "How many days do I have to return a laptop?", "intent": "returns", "product": "laptop", "answer": "10", "split": "train"}
+{"q": "Can I send back my router? How long do I have?", "intent": "returns", "product": "router", "answer": "21", "split": "test"}
+{"q": "How long does delivery of a headphones take?", "intent": "shipping", "product": "headphones", "answer": "3", "split": "train"}
+{"q": "How long does delivery of a laptop take?", "intent": "shipping", "product": "laptop", "answer": "2", "split": "train"}
+{"q": "Can I send back my router? How long do I have?", "intent": "returns", "product": "router", "answer": "21", "split": "test"}
+{"q": "Can I send back my router? How long do I have?", "intent": "returns", "product": "router", "answer": "21", "split": "test"}
+{"q": "How many days do I have to return a laptop?", "intent": "returns", "product": "laptop", "answer": "10", "split": "train"}
+{"q": "How long is the speaker warranty?", "intent": "warranty", "product": "speaker", "answer": "48", "split": "train"}
+{"q": "Can I send back my router? How long do I have?", "intent": "returns", "product": "router", "answer": "21", "split": "test"}
+{"q": "How long does delivery of a speaker take?", "intent": "shipping", "product": "speaker", "answer": "4", "split": "train"}
+{"q": "For how many months is my phone covered?", "intent": "warranty", "product": "phone", "answer": "24", "split": "test"}
+{"q": "How many days do I have to return a laptop?", "intent": "returns", "product": "laptop", "answer": "10", "split": "train"}
+{"q": "Can I send back my router? How long do I have?", "intent": "returns", "product": "router", "answer": "21", "split": "test"}
+{"q": "Can I send back my phone? How long do I have?", "intent": "returns", "product": "phone", "answer": "7", "split": "test"}
+{"q": "Can I send back my router? How long do I have?", "intent": "returns", "product": "router", "answer": "21", "split": "test"}
+{"q": "How many days do I have to return a laptop?", "intent": "returns", "product": "laptop", "answer": "10", "split": "train"}
+{"q": "How many days do I have to return a speaker?", "intent": "returns", "product": "speaker", "answer": "15", "split": "train"}
+{"q": "Can I send back my smartwatch? How long do I have?", "intent": "returns", "product": "smartwatch", "answer": "14", "split": "test"}
+{"q": "What is the return window for the router?", "intent": "returns", "product": "router", "answer": "21", "split": "train"}
+{"q": "hi", "intent": "greeting", "product": null, "answer": null, "split": "train"}
+{"q": "Can I send back my laptop? How long do I have?", "intent": "returns", "product": "laptop", "answer": "10", "split": "test"}
+{"q": "How many days do I have to return a laptop?", "intent": "returns", "product": "laptop", "answer": "10", "split": "train"}
+{"q": "How many days do I have to return a laptop?", "intent": "returns", "product": "laptop", "answer": "10", "split": "train"}
+{"q": "For how many months is my smartwatch covered?", "intent": "warranty", "product": "smartwatch", "answer": "6", "split": "test"}
+{"q": "For how many months is my smartwatch covered?", "intent": "warranty", "product": "smartwatch", "answer": "6", "split": "test"}
+{"q": "What is the return window for the router?", "intent": "returns", "product": "router", "answer": "21", "split": "train"}
+{"q": "What is the shipping time for the phone?", "intent": "shipping", "product": "phone", "answer": "6", "split": "test"}
+{"q": "Can I send back my phone? How long do I have?", "intent": "returns", "product": "phone", "answer": "7", "split": "test"}
+{"q": "thank you so much", "intent": "greeting", "product": null, "answer": null, "split": "train"}
+{"q": "How many days do I have to return a laptop?", "intent": "returns", "product": "laptop", "answer": "10", "split": "train"}
+{"q": "What is the warranty period for a router?", "intent": "warranty", "product": "router", "answer": "12", "split": "train"}
+{"q": "How long does delivery of a headphones take?", "intent": "shipping", "product": "headphones", "answer": "3", "split": "train"}
+{"q": "For how many months is my phone covered?", "intent": "warranty", "product": "phone", "answer": "24", "split": "test"}
+{"q": "Can I send back my router? How long do I have?", "intent": "returns", "product": "router", "answer": "21", "split": "test"}
+{"q": "How many days do I have to return a laptop?", "intent": "returns", "product": "laptop", "answer": "10", "split": "train"}
+{"q": "For how many months is my smartwatch covered?", "intent": "warranty", "product": "smartwatch", "answer": "6", "split": "test"}
+{"q": "For how many months is my smartwatch covered?", "intent": "warranty", "product": "smartwatch", "answer": "6", "split": "test"}
+{"q": "Can I send back my router? How long do I have?", "intent": "returns", "product": "router", "answer": "21", "split": "test"}
+{"q": "Can I send back my router? How long do I have?", "intent": "returns", "product": "router", "answer": "21", "split": "test"}
+{"q": "How long does delivery of a monitor take?", "intent": "shipping", "product": "monitor", "answer": "11", "split": "train"}
+{"q": "For how many months is my smartwatch covered?", "intent": "warranty", "product": "smartwatch", "answer": "6", "split": "test"}
+{"q": "For how many months is my phone covered?", "intent": "warranty", "product": "phone", "answer": "24", "split": "test"}
+{"q": "What is the return window for the camera?", "intent": "returns", "product": "camera", "answer": "60", "split": "train"}
+{"q": "How many days do I have to return a laptop?", "intent": "returns", "product": "laptop", "answer": "10", "split": "train"}
+{"q": "bye", "intent": "greeting", "product": null, "answer": null, "split": "test"}
+{"q": "What is the shipping time for the router?", "intent": "shipping", "product": "router", "answer": "8", "split": "test"}
+{"q": "hello there", "intent": "greeting", "product": null, "answer": null, "split": "train"}
+{"q": "How long does delivery of a monitor take?", "intent": "shipping", "product": "monitor", "answer": "11", "split": "train"}
+{"q": "How long is the laptop warranty?", "intent": "warranty", "product": "laptop", "answer": "9", "split": "train"}
+{"q": "How many days do I have to return a laptop?", "intent": "returns", "product": "laptop", "answer": "10", "split": "train"}
+{"q": "What is the return window for the router?", "intent": "returns", "product": "router", "answer": "21", "split": "train"}
+{"q": "Can I send back my router? How long do I have?", "intent": "returns", "product": "router", "answer": "21", "split": "test"}
+{"q": "What is the warranty period for a router?", "intent": "warranty", "product": "router", "answer": "12", "split": "train"}
+{"q": "How many days do I have to return a laptop?", "intent": "returns", "product": "laptop", "answer": "10", "split": "train"}
+{"q": "What is the warranty period for a router?", "intent": "warranty", "product": "router", "answer": "12", "split": "train"}
+{"q": "thank you so much", "intent": "greeting", "product": null, "answer": null, "split": "train"}
+{"q": "Can I send back my router? How long do I have?", "intent": "returns", "product": "router", "answer": "21", "split": "test"}
+{"q": "hi", "intent": "greeting", "product": null, "answer": null, "split": "train"}
+{"q": "For how many months is my smartwatch covered?", "intent": "warranty", "product": "smartwatch", "answer": "6", "split": "test"}
+{"q": "For how many months is my smartwatch covered?", "intent": "warranty", "product": "smartwatch", "answer": "6", "split": "test"}
+{"q": "What is the warranty period for a phone?", "intent": "warranty", "product": "phone", "answer": "24", "split": "train"}
+{"q": "What is the shipping time for the monitor?", "intent": "shipping", "product": "monitor", "answer": "11", "split": "test"}
+{"q": "What is the return window for the camera?", "intent": "returns", "product": "camera", "answer": "60", "split": "train"}
+{"q": "What is the warranty period for a camera?", "intent": "warranty", "product": "camera", "answer": "36", "split": "train"}
+{"q": "How many days do I have to return a laptop?", "intent": "returns", "product": "laptop", "answer": "10", "split": "train"}
+{"q": "Can I send back my router? How long do I have?", "intent": "returns", "product": "router", "answer": "21", "split": "test"}
+{"q": "hello there", "intent": "greeting", "product": null, "answer": null, "split": "train"}
+{"q": "Can I send back my smartwatch? How long do I have?", "intent": "returns", "product": "smartwatch", "answer": "14", "split": "test"}
+{"q": "What is the return window for the camera?", "intent": "returns", "product": "camera", "answer": "60", "split": "train"}
+{"q": "How long is the monitor warranty?", "intent": "warranty", "product": "monitor", "answer": "30", "split": "train"}
+{"q": "How many days do I have to return a laptop?", "intent": "returns", "product": "laptop", "answer": "10", "split": "train"}
+{"q": "How long does delivery of a laptop take?", "intent": "shipping", "product": "laptop", "answer": "2", "split": "train"}
+{"q": "How long is the phone warranty?", "intent": "warranty", "product": "phone", "answer": "24", "split": "train"}
+{"q": "How long is the laptop warranty?", "intent": "warranty", "product": "laptop", "answer": "9", "split": "train"}
+{"q": "How many days do I have to return a laptop?", "intent": "returns", "product": "laptop", "answer": "10", "split": "train"}
+{"q": "When will my phone arrive?", "intent": "shipping", "product": "phone", "answer": "6", "split": "train"}
+{"q": "How many days do I have to return a laptop?", "intent": "returns", "product": "laptop", "answer": "10", "split": "train"}
+{"q": "How many days do I have to return a laptop?", "intent": "returns", "product": "laptop", "answer": "10", "split": "train"}
+{"q": "How long does delivery of a laptop take?", "intent": "shipping", "product": "laptop", "answer": "2", "split": "train"}
+{"q": "When will my smartwatch arrive?", "intent": "shipping", "product": "smartwatch", "answer": "9", "split": "train"}
+{"q": "Can I send back my router? How long do I have?", "intent": "returns", "product": "router", "answer": "21", "split": "test"}
+{"q": "How many days do I have to return a laptop?", "intent": "returns", "product": "laptop", "answer": "10", "split": "train"}
+{"q": "thanks", "intent": "greeting", "product": null, "answer": null, "split": "train"}
+{"q": "Can I send back my router? How long do I have?", "intent": "returns", "product": "router", "answer": "21", "split": "test"}
+{"q": "How long does delivery of a laptop take?", "intent": "shipping", "product": "laptop", "answer": "2", "split": "train"}
+{"q": "How long is the speaker warranty?", "intent": "warranty", "product": "speaker", "answer": "48", "split": "train"}
+{"q": "For how many months is my smartwatch covered?", "intent": "warranty", "product": "smartwatch", "answer": "6", "split": "test"}
+{"q": "Can I send back my smartwatch? How long do I have?", "intent": "returns", "product": "smartwatch", "answer": "14", "split": "test"}
+{"q": "good morning", "intent": "greeting", "product": null, "answer": null, "split": "train"}
+{"q": "How many days do I have to return a speaker?", "intent": "returns", "product": "speaker", "answer": "15", "split": "train"}
+{"q": "Can I send back my router? How long do I have?", "intent": "returns", "product": "router", "answer": "21", "split": "test"}
+{"q": "What is the return window for the smartwatch?", "intent": "returns", "product": "smartwatch", "answer": "14", "split": "train"}
+{"q": "Can I send back my router? How long do I have?", "intent": "returns", "product": "router", "answer": "21", "split": "test"}
+{"q": "What is the warranty period for a router?", "intent": "warranty", "product": "router", "answer": "12", "split": "train"}
+{"q": "Can I send back my phone? How long do I have?", "intent": "returns", "product": "phone", "answer": "7", "split": "test"}
+{"q": "How long does delivery of a headphones take?", "intent": "shipping", "product": "headphones", "answer": "3", "split": "train"}
+{"q": "How long does delivery of a headphones take?", "intent": "shipping", "product": "headphones", "answer": "3", "split": "train"}
+{"q": "How long is the monitor warranty?", "intent": "warranty", "product": "monitor", "answer": "30", "split": "train"}
+{"q": "How many days do I have to return a laptop?", "intent": "returns", "product": "laptop", "answer": "10", "split": "train"}
+{"q": "What is the return window for the router?", "intent": "returns", "product": "router", "answer": "21", "split": "train"}
+{"q": "bye", "intent": "greeting", "product": null, "answer": null, "split": "test"}
+{"q": "What is the shipping time for the monitor?", "intent": "shipping", "product": "monitor", "answer": "11", "split": "test"}
+{"q": "How many days do I have to return a laptop?", "intent": "returns", "product": "laptop", "answer": "10", "split": "train"}
+{"q": "Can I send back my router? How long do I have?", "intent": "returns", "product": "router", "answer": "21", "split": "test"}
+{"q": "Can I send back my router? How long do I have?", "intent": "returns", "product": "router", "answer": "21", "split": "test"}
+{"q": "What is the return window for the headphones?", "intent": "returns", "product": "headphones", "answer": "30", "split": "train"}
+{"q": "For how many months is my monitor covered?", "intent": "warranty", "product": "monitor", "answer": "30", "split": "test"}
+{"q": "For how many months is my monitor covered?", "intent": "warranty", "product": "monitor", "answer": "30", "split": "test"}
+{"q": "What is the warranty period for a router?", "intent": "warranty", "product": "router", "answer": "12", "split": "train"}
+{"q": "How many days do I have to return a laptop?", "intent": "returns", "product": "laptop", "answer": "10", "split": "train"}
+{"q": "What is the shipping time for the router?", "intent": "shipping", "product": "router", "answer": "8", "split": "test"}
+{"q": "hi", "intent": "greeting", "product": null, "answer": null, "split": "test"}
+{"q": "How many days do I have to return a camera?", "intent": "returns", "product": "camera", "answer": "60", "split": "train"}
+{"q": "For how many months is my headphones covered?", "intent": "warranty", "product": "headphones", "answer": "18", "split": "test"}
+{"q": "How long is the smartwatch warranty?", "intent": "warranty", "product": "smartwatch", "answer": "6", "split": "train"}
+{"q": "How many days do I have to return a laptop?", "intent": "returns", "product": "laptop", "answer": "10", "split": "train"}
+{"q": "Can I send back my camera? How long do I have?", "intent": "returns", "product": "camera", "answer": "60", "split": "test"}
+{"q": "How long does delivery of a headphones take?", "intent": "shipping", "product": "headphones", "answer": "3", "split": "train"}
+{"q": "Can I send back my phone? How long do I have?", "intent": "returns", "product": "phone", "answer": "7", "split": "test"}
+{"q": "What is the warranty period for a headphones?", "intent": "warranty", "product": "headphones", "answer": "18", "split": "train"}
+{"q": "How many days do I have to return a laptop?", "intent": "returns", "product": "laptop", "answer": "10", "split": "train"}
+{"q": "How many days do I have to return a laptop?", "intent": "returns", "product": "laptop", "answer": "10", "split": "train"}
+{"q": "How many days do I have to return a laptop?", "intent": "returns", "product": "laptop", "answer": "10", "split": "train"}
+{"q": "What is the return window for the camera?", "intent": "returns", "product": "camera", "answer": "60", "split": "train"}
+{"q": "Can I send back my router? How long do I have?", "intent": "returns", "product": "router", "answer": "21", "split": "test"}
+{"q": "How many days do I have to return a camera?", "intent": "returns", "product": "camera", "answer": "60", "split": "train"}
+{"q": "What is the warranty period for a camera?", "intent": "warranty", "product": "camera", "answer": "36", "split": "train"}
+{"q": "Can I send back my router? How long do I have?", "intent": "returns", "product": "router", "answer": "21", "split": "test"}
+{"q": "How long is the speaker warranty?", "intent": "warranty", "product": "speaker", "answer": "48", "split": "train"}

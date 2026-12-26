@@ -1,0 +1,9 @@
+torch>=2.4
+transformers>=4.56,<5
+huggingface_hub
+sentence-transformers>=3,<6
+scikit-learn
+numpy
+requests
+fastapi
+uvicorn
